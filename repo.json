@@ -12,6 +12,14 @@
       "localizedDescription": "Testovacie buildy Haku pred vydaním do TestFlightu a App Store. Prihlásenie rovnaké ako v Haku.",
       "versions": [
         {
+          "version": "1.22.1",
+          "buildVersion": "243",
+          "date": "2027-01-01",
+          "localizedDescription": "TV program a zdroje, nahrávanie bez prekvapení, Pokračovať na TV, Pozrieť spolu, Dnes večer v telke, Stav Haku, pauza Live TV.",
+          "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-1-243.ipa",
+          "size": 54066401
+        },
+        {
           "version": "1.22.0",
           "buildVersion": "242",
           "date": "2027-01-01",
@@ -28,11 +36,11 @@
           "size": 53908869
         }
       ],
-      "version": "1.22.0",
+      "version": "1.22.1",
       "versionDate": "2027-01-01",
-      "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-0-242.ipa",
-      "size": 54037532,
-      "versionDescription": "Tvoj mesiac v Haku a Haku Wrapped (animované, ťukaním), plus všetko z 1.21.2."
+      "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-1-243.ipa",
+      "size": 54066401,
+      "versionDescription": "TV program a zdroje, nahrávanie bez prekvapení, Pokračovať na TV, Pozrieť spolu, Dnes večer v telke, Stav Haku, pauza Live TV."
     },
     {
       "name": "Weather App",
