@@ -12,6 +12,14 @@
       "localizedDescription": "Testovacie buildy Haku pred vydaním do TestFlightu a App Store. Prihlásenie rovnaké ako v Haku.",
       "versions": [
         {
+          "version": "1.22.4",
+          "buildVersion": "246",
+          "date": "2027-01-02",
+          "localizedDescription": "Ovládač: Prehrávať na…, spoľahlivejšie Prehrať na TV, pauza Live TV na TV.",
+          "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-4-246.ipa",
+          "size": 54075525
+        },
+        {
           "version": "1.22.3",
           "buildVersion": "245",
           "date": "2027-01-01",
@@ -26,21 +34,13 @@
           "localizedDescription": "Live TV na mobile: veľká pauza, tlačidlá Čo ide ďalej, Nahrať, Kanály a Naživo.",
           "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-2-244.ipa",
           "size": 54068741
-        },
-        {
-          "version": "1.22.1",
-          "buildVersion": "243",
-          "date": "2027-01-01",
-          "localizedDescription": "TV program a zdroje, nahrávanie bez prekvapení, Pokračovať na TV, Pozrieť spolu, Dnes večer v telke, Stav Haku, pauza Live TV.",
-          "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-1-243.ipa",
-          "size": 54066401
         }
       ],
-      "version": "1.22.3",
-      "versionDate": "2027-01-01",
-      "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-3-245.ipa",
-      "size": 54073515,
-      "versionDescription": "Všetko na zajtrajší test: nahrávanie, TV program, Live TV pauza, Prehrať/Pokračovať na TV, Pozrieť spolu, Wrapped s kartou na príbeh."
+      "version": "1.22.4",
+      "versionDate": "2027-01-02",
+      "downloadURL": "https://kino.evanes.qzz.io/haku-test-1-22-4-246.ipa",
+      "size": 54075525,
+      "versionDescription": "Ovládač: Prehrávať na…, spoľahlivejšie Prehrať na TV, pauza Live TV na TV."
     },
     {
       "name": "Weather App",
